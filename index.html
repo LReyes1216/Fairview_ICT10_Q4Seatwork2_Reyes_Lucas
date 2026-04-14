@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SW 2</title>
+     <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" rel="stylesheet">
+</head>
+<body>
+    <br><br>
+        <div class="container mx-auto d-block text-center">
+        <div class="card-mt-4 container mx-auto d-block p-4 border rounded" style="max-width: 900px; background-color: white; box-shadow: 0 4px 4px rgba(0, 0, 0, 0.1);">
+    <div class="card-header text-white" style="padding: 10px; background-color: #0a4c86; border-radius: 8px; text-align: center; font-family: Arial; font-weight: bold; font-size: 24px;">Grade 10 Classmates System <span style="font-size: 13px; color: rgb(227, 227, 227); font-style: italic; font-weight: 100;"><br>Add and view your classmates</span></div>
+    <br>
+
+        <label for="name">Name:</label><br>
+            <input type="text" name="name" id="name" class="form-control mx-auto d-block" placeholder="Enter your name..." required style="width: 500px;"><br> 
+
+            <label for="section">Section:</label><br>
+        <input type="text" name="section" id="section" class="form-control mx-auto d-block" placeholder="Enter your section..." style="width: 500px;"><br>
+
+         <label for="favsubject">Favourite Subject:</label><br>
+        <input type="text" name="favsubject" id="favsubject" class="form-control mx-auto d-block" placeholder="Enter your favourite subject..." style="width: 500px;"><br>
+
+        <br>
+    <button class="btn" style="background-color: #c9346b; border: none; color: white;" py-click="add_classmate" id="add_classmate">Add Classmate</button>
+    <button class="btn" style="background-color: #c9ae34; border: none; color: white;" py-click="show_list" id="show_list">Show List</button>
+    <br><br><br>
+       
+    <div class="line" style="border-top: #0d9127 solid 2px;"></div>
+    <h3 style="padding-top: 15px;">Classmate List:</h3>
+    <br>
+        <div id="output"></div>
+    </div>
+    </div>
+    </div>
+    <br><br>
+    <py-script src="main.py"></py-script>
+</body>
+</html>
